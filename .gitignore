@@ -1,11 +1,7 @@
-build/
-CMakeFiles/
-CMakeCache.txt
-compile_commands.json
-*.elf
-*.bin
-*.hex
-*.map
-.vscode/*
-!.vscode/launch.json
-!.vscode/tasks.json
+# STM32CubeIDE build outputs
+stm32_firmware/Debug/
+stm32_firmware/Release/
+
+# ESP-IDF build outputs
+esp32_webserver/build/
+esp32_webserver/managed_components/

@@ -1,0 +1,158 @@
+[
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Core\\Src\\main.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Core\\Src\\main.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Core/Src/main.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Core/Src/main.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Core\\Src\\stm32f1xx_hal_msp.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Core\\Src\\stm32f1xx_hal_msp.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Core/Src/stm32f1xx_hal_msp.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Core/Src/stm32f1xx_hal_msp.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Core\\Src\\stm32f1xx_it.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Core\\Src\\stm32f1xx_it.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Core/Src/stm32f1xx_it.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Core/Src/stm32f1xx_it.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Core\\Src\\syscalls.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Core\\Src\\syscalls.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Core/Src/syscalls.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Core/Src/syscalls.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Core\\Src\\sysmem.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Core\\Src\\sysmem.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Core/Src/sysmem.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Core/Src/sysmem.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Core\\Src\\system_stm32f1xx.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Core\\Src\\system_stm32f1xx.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Core/Src/system_stm32f1xx.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Core/Src/system_stm32f1xx.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -g3 -x assembler-with-cpp -o CMakeFiles\\STM32_Balancing_Robot.dir\\Core\\Startup\\startup_stm32f103c8tx.s.obj -c D:\\Prj\\STM32_Balancing_Robot\\Core\\Startup\\startup_stm32f103c8tx.s",
+  "file": "D:/Prj/STM32_Balancing_Robot/Core/Startup/startup_stm32f103c8tx.s",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Core/Startup/startup_stm32f103c8tx.s.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_cortex.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_cortex.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_dma.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_dma.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_exti.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_exti.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_flash.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_flash.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_flash_ex.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_flash_ex.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_gpio.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_gpio.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_gpio_ex.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_gpio_ex.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_i2c.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_i2c.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_pwr.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_pwr.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_rcc.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_rcc.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_rcc_ex.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_rcc_ex.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_tim.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_tim.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_tim_ex.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_tim_ex.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_uart.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_uart.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_iwdg.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_iwdg.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_iwdg.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_iwdg.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Mylib\\Motor.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Mylib\\Motor.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Mylib/Motor.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Mylib/Motor.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Mylib\\MPU6050.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Mylib\\MPU6050.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Mylib/MPU6050.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Mylib/MPU6050.c.obj"
+},
+{
+  "directory": "D:/Prj/STM32_Balancing_Robot/build/Debug",
+  "command": "C:\\Users\\PC\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -ID:/Prj/STM32_Balancing_Robot/Core/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Prj/STM32_Balancing_Robot/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Prj/STM32_Balancing_Robot/Drivers/CMSIS/Include -ID:/Prj/STM32_Balancing_Robot/Mylib -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m3 -mlittle-endian -mthumb --specs=nano.specs -std=gnu11 -g3 -O0 -Wall -fstack-usage -fcyclomatic-complexity -o CMakeFiles\\STM32_Balancing_Robot.dir\\Mylib\\PID.c.obj -c D:\\Prj\\STM32_Balancing_Robot\\Mylib\\PID.c",
+  "file": "D:/Prj/STM32_Balancing_Robot/Mylib/PID.c",
+  "output": "D:/Prj/STM32_Balancing_Robot/build/Debug/CMakeFiles/STM32_Balancing_Robot.dir/Mylib/PID.c.obj"
+}
+]

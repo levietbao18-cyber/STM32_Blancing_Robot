@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Joystick Robot Cân Bằng</title>
+    <style>
+        :root {
+            --bg-main: #f1f5f9;
+            --bg-card: #ffffff;
+            --text-primary: #0f172a;
+            --text-secondary: #64748b;
+            --accent: #2563eb;
+            --accent-light: #dbeafe;
+            --border-color: #e2e8f0;
+            --success-bg: #dcfce7;
+            --success-text: #15803d;
+            --danger-bg: #fee2e2;
+            --danger-text: #b91c1c;
+        }
+
+        * {
+            box-sizing: border-box;
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-touch-callout: none;
+        }
+
+        body {
+            background-color: var(--bg-main);
+            color: var(--text-primary);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 100dvh;
+            touch-action: none;
+            /* Khóa cuộn trang khi kéo joystick */
+        }
+
+        /* HEADER & TRẠNG THÁI KẾT NỐI */
+        .header {
+            text-align: center;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        h2 {
+            margin: 4px 0 10px 0;
+            font-size: 20px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            color: var(--text-primary);
+        }
+
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 600;
+            background-color: var(--danger-bg);
+            color: var(--danger-text);
+            transition: all 0.3s ease;
+        }
+
+        .status-badge.connected {
+            background-color: var(--success-bg);
+            color: var(--success-text);
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: currentColor;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.4;
+            }
+        }
+
+        /* BẢNG HIỂN THỊ THÔNG SỐ (TELEMETRY) */
+        .telemetry {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            width: 100%;
+            max-width: 380px;
+            margin-top: 12px;
+        }
+
+        .data-card {
+            background: var(--bg-card);
+            padding: 12px 16px;
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+            text-align: center;
+        }
+
+        .data-label {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .val {
+            display: block;
+            color: var(--accent);
+            font-size: 28px;
+            font-weight: 800;
+            margin: 4px 0 8px 0;
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* Thanh đo lực đẩy trực quan */
+        .bar-track {
+            width: 100%;
+            height: 6px;
+            background: #e2e8f0;
+            border-radius: 3px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bar-fill {
+            position: absolute;
+            top: 0;
+            height: 100%;
+            background: var(--accent);
+            border-radius: 3px;
+            width: 0%;
+            left: 50%;
+            transition: width 0.05s, left 0.05s;
+        }
+
+        /* KHU VỰC JOYSTICK ẢO */
+        .joystick-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 15px 0;
+        }
+
+        #joystick-container {
+            position: relative;
+            width: 250px;
+            height: 250px;
+            background: radial-gradient(circle, #ffffff 0%, #f8fafc 70%, #e2e8f0 100%);
+            border: 2px solid #cbd5e1;
+            border-radius: 50%;
+            box-shadow:
+                inset 0 4px 12px rgba(15, 23, 42, 0.06),
+                0 10px 25px rgba(15, 23, 42, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Đường kẻ trục X, Y và vòng tâm ngắm */
+        .crosshair-x,
+        .crosshair-y {
+            position: absolute;
+            background-color: #cbd5e1;
+            pointer-events: none;
+        }
+
+        .crosshair-x {
+            width: 85%;
+            height: 1px;
+        }
+
+        .crosshair-y {
+            width: 1px;
+            height: 85%;
+        }
+
+        .inner-ring {
+            position: absolute;
+            width: 120px;
+            height: 120px;
+            border: 1px dashed #cbd5e1;
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        /* Nhãn hướng N-S-E-W */
+        .dir-label {
+            position: absolute;
+            font-size: 10px;
+            font-weight: 700;
+            color: #94a3b8;
+            pointer-events: none;
+        }
+
+        .dir-up {
+            top: 8px;
+        }
+
+        .dir-down {
+            bottom: 8px;
+        }
+
+        .dir-left {
+            left: 10px;
+        }
+
+        .dir-right {
+            right: 10px;
+        }
+
+        /* NÚM GẠT JOYSTICK */
+        #joystick-knob {
+            position: absolute;
+            width: 76px;
+            height: 76px;
+            background: linear-gradient(145deg, #3b82f6, #1d4ed8);
+            border: 3px solid #ffffff;
+            border-radius: 50%;
+            box-shadow: 0 8px 20px rgba(37, 99, 235, 0.35);
+            cursor: grab;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Chấm tròn nhỏ trên mặt núm gạt */
+        #joystick-knob::after {
+            content: "";
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        #joystick-knob.active {
+            cursor: grabbing;
+            background: linear-gradient(145deg, #2563eb, #1e40af);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.5);
+        }
+
+        /* Chỉ bật hiệu ứng trượt mượt khi buông tay đàn hồi về 0 */
+        #joystick-knob.spring-back {
+            transition: transform 0.2s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        /* BẢNG TÙY CHỈNH NHANH (SPEED LIMIT) */
+        .controls-footer {
+            background: var(--bg-card);
+            width: 100%;
+            max-width: 380px;
+            padding: 12px 16px;
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+            margin-bottom: 8px;
+        }
+
+        .limit-header {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text-secondary);
+            margin-bottom: 8px;
+        }
+
+        .mode-selector {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+        }
+
+        .mode-btn {
+            padding: 8px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-main);
+            color: var(--text-secondary);
+            border-radius: 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+
+        .mode-btn.active {
+            background: var(--accent-light);
+            color: var(--accent);
+            border-color: var(--accent);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- PHẦN ĐẦU & TRẠNG THÁI -->
+    <div class="header">
+        <h2>ROBOT BALANCING</h2>
+        <div id="status" class="status-badge">
+            <span class="status-dot"></span>
+            <span id="status-text">Đang kết nối WebSocket...</span>
+        </div>
+
+        <!-- BẢNG THÔNG SỐ TELEMETRY -->
+        <div class="telemetry">
+            <div class="data-card">
+                <span class="data-label">Tiến / Lùi</span>
+                <span id="val-speed" class="val">0</span>
+                <div class="bar-track">
+                    <div id="bar-speed" class="bar-fill"></div>
+                </div>
+            </div>
+            <div class="data-card">
+                <span class="data-label">Trái / Phải</span>
+                <span id="val-steer" class="val">0</span>
+                <div class="bar-track">
+                    <div id="bar-steer" class="bar-fill"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- KHU VỰC JOYSTICK -->
+    <div class="joystick-wrapper">
+        <div id="joystick-container">
+            <div class="crosshair-x"></div>
+            <div class="crosshair-y"></div>
+            <div class="inner-ring"></div>
+            <span class="dir-label dir-up">TIẾN</span>
+            <span class="dir-label dir-down">LÙI</span>
+            <span class="dir-label dir-left">TRÁI</span>
+            <span class="dir-label dir-right">PHẢI</span>
+
+            <div id="joystick-knob" class="spring-back"></div>
+        </div>
+    </div>
+
+    <!-- GIỚI HẠN TỐC ĐỘ AN TOÀN -->
+    <div class="controls-footer">
+        <div class="limit-header">
+            <span>GIỚI HẠN TỐC ĐỘ ĐẦU RA</span>
+            <span id="limit-label" style="color: var(--accent)">100%</span>
+        </div>
+        <div class="mode-selector">
+            <button class="mode-btn" onclick="setLimit(0.5, this)">50% (Êm)</button>
+            <button class="mode-btn" onclick="setLimit(0.75, this)">75% (Vừa)</button>
+            <button class="mode-btn active" onclick="setLimit(1.0, this)">100% (Max)</button>
+        </div>
+    </div>
+
+    <script>
+        const container = document.getElementById('joystick-container');
+        const knob = document.getElementById('joystick-knob');
+        const valSpeed = document.getElementById('val-speed');
+        const valSteer = document.getElementById('val-steer');
+        const barSpeed = document.getElementById('bar-speed');
+        const barSteer = document.getElementById('bar-steer');
+        const statusBadge = document.getElementById('status');
+        const statusText = document.getElementById('status-text');
+
+        const radius = 85;       // Bán kính di chuyển tối đa của núm gạt (px)
+        const deadzone = 5;      // Vùng chết ở tâm (%) chống nhiễu rung tay
+        let maxScale = 1.0;      // Hệ số giới hạn tốc độ (0.5 -> 1.0)
+
+        let centerX, centerY;
+        let isDragging = false;
+        let currentSpeed = 0;
+        let currentSteer = 0;
+
+        // --- CHỌN MỨC GIỚI HẠN TỐC ĐỘ ---
+        function setLimit(scale, btnElement) {
+            maxScale = scale;
+            document.getElementById('limit-label').innerText = `${Math.round(scale * 100)}%`;
+            document.querySelectorAll('.mode-btn').forEach(btn => btn.classList.remove('active'));
+            btnElement.classList.add('active');
+        }
+
+        // --- 1. KẾT NỐI WEBSOCKET VỚI ESP32 ---
+        const gateway = `ws://${window.location.hostname}/ws`;
+        let websocket;
+
+        function initWebSocket() {
+            websocket = new WebSocket(gateway);
+            websocket.onopen = () => {
+                statusText.innerText = "Đã kết nối Robot";
+                statusBadge.classList.add('connected');
+            };
+            websocket.onclose = () => {
+                statusText.innerText = "Mất kết nối - Đang thử lại...";
+                statusBadge.classList.remove('connected');
+                setTimeout(initWebSocket, 2000);
+            };
+        }
+
+        // --- 2. CẬP NHẬT THANH TRẠNG THÁI (VISUAL BAR) ---
+        function updateBars(speed, steer) {
+            // Speed bar
+            if (speed >= 0) {
+                barSpeed.style.left = '50%';
+                barSpeed.style.width = `${speed / 2}%`;
+            } else {
+                barSpeed.style.left = `${50 + speed / 2}%`;
+                barSpeed.style.width = `${Math.abs(speed) / 2}%`;
+            }
+
+            // Steer bar
+            if (steer >= 0) {
+                barSteer.style.left = '50%';
+                barSteer.style.width = `${steer / 2}%`;
+            } else {
+                barSteer.style.left = `${50 + steer / 2}%`;
+                barSteer.style.width = `${Math.abs(steer) / 2}%`;
+            }
+        }
+
+        // --- 3. TÍNH TOÁN TỌA ĐỘ VÀ GIỚI HẠN VÒNG TRÒN ---
+        function updateJoystick(clientX, clientY) {
+            let dx = clientX - centerX;
+            let dy = clientY - centerY;
+            let distance = Math.hypot(dx, dy);
+
+            // Giới hạn núm gạt không trượt ra khỏi vòng tròn
+            if (distance > radius) {
+                dx = (dx / distance) * radius;
+                dy = (dy / distance) * radius;
+            }
+
+            // Di chuyển núm gạt ngay lập tức
+            knob.style.transform = `translate(${dx}px, ${dy}px)`;
+
+            // Quy đổi sang phần trăm thô (-100 đến +100)
+            let rawSpeed = (-dy / radius) * 100;
+            let rawSteer = (dx / radius) * 100;
+
+            // Áp dụng vùng chết (Deadzone) ở gần tâm
+            if (Math.abs(rawSpeed) < deadzone) rawSpeed = 0;
+            if (Math.abs(rawSteer) < deadzone) rawSteer = 0;
+
+            // Nhân với hệ số giới hạn tốc độ
+            currentSpeed = Math.round(rawSpeed * maxScale);
+            currentSteer = Math.round(rawSteer * maxScale);
+
+            valSpeed.innerText = currentSpeed;
+            valSteer.innerText = currentSteer;
+            updateBars(currentSpeed, currentSteer);
+        }
+
+        // --- 4. XỬ LÝ SỰ KIỆN POINTER (CHUẨN CHO CẢ CẢM ỨNG & CHUỘT) ---
+        container.addEventListener('pointerdown', (e) => {
+            isDragging = true;
+            container.setPointerCapture(e.pointerId); // Giữ chặt sự kiện kể cả khi tay trượt ra ngoài
+
+            // Tắt transition khi kéo để không bị trễ tay
+            knob.classList.remove('spring-back');
+            knob.classList.add('active');
+
+            // Rung phản hồi nhẹ trên điện thoại (nếu hỗ trợ)
+            if (navigator.vibrate) navigator.vibrate(15);
+
+            const rect = container.getBoundingClientRect();
+            centerX = rect.left + rect.width / 2;
+            centerY = rect.top + rect.height / 2;
+            updateJoystick(e.clientX, e.clientY);
+        });
+
+        container.addEventListener('pointermove', (e) => {
+            if (!isDragging) return;
+            updateJoystick(e.clientX, e.clientY);
+        });
+
+        function stopJoystick() {
+            if (!isDragging) return;
+            isDragging = false;
+
+            // Bật lại hiệu ứng đàn hồi mượt khi buông tay
+            knob.classList.add('spring-back');
+            knob.classList.remove('active');
+            knob.style.transform = `translate(0px, 0px)`;
+
+            currentSpeed = 0;
+            currentSteer = 0;
+            valSpeed.innerText = 0;
+            valSteer.innerText = 0;
+            updateBars(0, 0);
+
+            // Bắn lệnh dừng (0,0) ngay lập tức và gửi lặp sau 30ms để chống rớt gói tin
+            sendData();
+            setTimeout(sendData, 30);
+        }
+
+        container.addEventListener('pointerup', stopJoystick);
+        container.addEventListener('pointercancel', stopJoystick);
+        window.addEventListener('blur', stopJoystick);
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) stopJoystick();
+        });
+
+        // --- 5. BẮN DỮ LIỆU ĐỊNH KỲ (CHU KỲ 30ms KHỚP STM32) ---
+        function sendData() {
+            if (websocket && websocket.readyState === WebSocket.OPEN) {
+                websocket.send(`${currentSpeed},${currentSteer}`);
+            }
+        }
+
+        setInterval(() => {
+            if (isDragging) sendData();
+        }, 30);
+
+        window.onload = initWebSocket;
+    </script>
+</body>
+
+</html>
