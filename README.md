@@ -120,13 +120,7 @@ Firmware for a two-wheeled self-balancing robot written in C (STM32 HAL) on the 
 
    * Increase `Speed_Kp` to brake harder against external pushes; adjust `Speed_Ki` gently to pull the robot back toward its starting position without inducing slow oscillations.
 
-## 6. Future Improvements
-
-* Implement a serial command parser over `USART2` (using a Bluetooth HC-05/HC-06 or ESP32 module) for wireless forward, backward, and turning control.
-
-* Add differential wheel velocity mixing (`turn_offset`) to allow smooth yaw rotation while balancing.
-
-## 7. Acknowledgments
+## 6. Acknowledgments
 
 * The 1D Kalman filter implementation in `MPU6050.c` / `MPU6050.h` is adapted from the open-source [TKJElectronics KalmanFilter](https://github.com/TKJElectronics/KalmanFilter) library.
   ## Video demo
